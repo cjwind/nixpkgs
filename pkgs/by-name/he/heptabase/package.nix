@@ -5,10 +5,10 @@
 }:
 let
   pname = "heptabase";
-  version = "1.102.0";
+  version = "1.119.3";
   src = fetchurl {
     url = "https://github.com/heptameta/project-meta/releases/download/v${version}/Heptabase-${version}.AppImage";
-    hash = "sha256-JVgreBuZaB5l20gG4Bccjq+R7rQTANptj9fEM0bgmv4=";
+    hash = "sha256-BSQzcOmfK9QfO0k33AbXTikXMvI7SAbc9HmkxLjLpmc=";
   };
 
   appimageContents = appimageTools.extractType2 { inherit pname version src; };
